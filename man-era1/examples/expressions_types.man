@@ -1,0 +1,14 @@
+let sys.i16 base = 12
+let sys.f32 scale = 1.5
+let sys.bool valid = base < 20 && scale >= 1.0
+let sys.i8 narrowed = sys.cast(sys.i8, base)
+let sys.int mask = 5 | 2
+
+sys.out(base + 5 * 2)
+sys.out(valid)
+sys.out(narrowed)
+sys.out(mask & 3)
+sys.out(mask ^ 1)
+sys.out(mask << 1)
+sys.out(!valid)
+sys.out((base + 4) / 2)

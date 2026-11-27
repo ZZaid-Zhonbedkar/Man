@@ -1,0 +1,3 @@
+FROM export_function import multiply as mltp 
+
+CALL mltp ## as it is treated as an import, it does not require FUN tag ##
