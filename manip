@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+SELF=$(readlink -f -- "$0")
+ROOT=$(CDPATH= cd -- "$(dirname -- "$SELF")" && pwd)
+exec "$ROOT/man" "$@"

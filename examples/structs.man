@@ -1,0 +1,19 @@
+STRUCT Point {
+    x: sys.int
+    y: sys.int
+}
+
+STRUCT Segment {
+    start: Point
+    end: Point
+}
+
+let MOV sys.Point p = Point { x: 5, y: 9 }
+sys.out(p.x)
+p.y = 12
+sys.out(p.y)
+
+let MOV sys.Segment s = Segment { start: Point { x: 1, y: 2 }, end: Point { x: 8, y: 9 } }
+sys.out(s.start.x)
+s.start.x = 3
+sys.out(s.start.x)

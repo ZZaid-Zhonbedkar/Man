@@ -1,0 +1,25 @@
+- stdlib, parcels and tools are not yet part of ERA1. They will either be used further on in ERA 1 or will be treated as frozen forstdlib, parcels and tools are not yet part of ERA1. They will either be used further on in ERA 1 or will be treated as frozen for ERA 2 architecture.
+ 
+-The unused directory is meant to act as a temp, where temporary builds will be stored to avoid bloating. Once there is no need of such files, the unused directory will be deleted
+
+- The target file is deliberately removed as it contains C transpiles and builds which bloat up the entire package, making it unnecessarily larger
+
+- The pipelines folder is currently frozen, but it will later contain links between native C and man, and python and man, and other languages connected
+
+- The .man folder is meant to be a part of the repo as it will be used later on to contain the source code of many CLI commands that wil be created
+
+- The build folder is excluded from the repository as it will bloat up the repo with a lot of unnecessary stuff
+
+-Iinitially, to make it like rust, a maninit.toml simmilar to cargo.toml was created to be a part of every project. However, to save time, this has been removed as a necessity. For a project to be treated as a package, a manparcels.toml will be added later.
+
+-parcel.lock is meant for ERA 3 as we don't have parcels in ERA1, that's why it's removed
+
+-Parcels folder is officially removed as it does not find uses before ERA 3: ECOSYSTEMS
+
+-Extensions directory was added as it will carry synatx highlighting, linting, intellisense and icon extensions with different themes. This will be done only after ERA1 architecture is frozen
+
+-The pacakage manager script file is not yet built. Its planned for the future, ERA 3: ECOSYSTEMS
+
+-The .env file may contain some databse links within my code. Therefore removed
+
+-The version name is updated to 0.1.7, and shall change by 0.0.1 by each completed milestone.

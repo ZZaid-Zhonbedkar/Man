@@ -1,0 +1,10 @@
+let MOV sys.int[4] scores = [10, 20, 30, 40]
+sys.out(scores[2])
+scores[2] = 35
+sys.out(scores[2])
+
+let MOV sys.tuple(sys.int, sys.str) item = (7, "seven")
+sys.out(item.0)
+sys.out(item.1)
+item.0 = 8
+sys.out(item.0)

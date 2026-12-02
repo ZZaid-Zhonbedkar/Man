@@ -1,0 +1,8 @@
+let sys.int x = 10
+    let sys.int y = 8
+    sys.out(sys.op(x + y))
+    sys.out(sys.op(x - y))
+    sys.out(sys.op(x * y))
+    sys.out(sys.op(x / y))
+    sys.out(sys.op(x % y))
+    sys.out("Please note that nested operations as above are possible in Man")

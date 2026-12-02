@@ -1,0 +1,13 @@
+let sys.i8 signed_small = -100
+let sys.u16 unsigned_value = 65000
+let sys.f32 ratio = 1.5
+let sys.char marker = 'M'
+let sys.str escaped = "first line\nsecond line"
+let sys.str raw = r"literal \n stays two characters"
+
+sys.out(signed_small)
+sys.out(unsigned_value)
+sys.out(ratio)
+sys.out(marker)
+sys.out(escaped)
+sys.out(raw)

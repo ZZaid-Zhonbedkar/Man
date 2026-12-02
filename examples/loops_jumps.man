@@ -1,0 +1,31 @@
+let MOV sys.int count = 0
+
+WHILE count < 3 {
+    sys.out(count)
+    count = sys.op(count + 1)
+}
+
+FOR (let MOV sys.int i = 0; i < 3; i = i + 1) {
+    IF i == 1 {
+        CONTINUE
+    }
+    sys.out(i)
+}
+
+DO {
+    count = sys.op(count + 1)
+} WHILE count < 5
+
+WHILE count < 6 {
+    count = sys.op(count + 1)
+    BREAK
+}
+
+FUN jump_demo(value) -> {
+    GOTO done
+    sys.out("unreachable")
+    LABEL done:
+    sys.out(value)
+    RETURN
+}
+CALL FUN(jump_demo(7))

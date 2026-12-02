@@ -1,0 +1,1 @@
+sys.out("Hello from Man... Look away, i'll MANipulate you!!")

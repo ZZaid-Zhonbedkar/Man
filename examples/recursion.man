@@ -1,0 +1,9 @@
+FUN factorial(n: sys.int) -> sys.int {
+    IF n <= 1 {
+        RETURN 1
+    } ELSE {
+        RETURN n * factorial(n - 1)
+    }
+}
+
+sys.out(factorial(6))

@@ -1,0 +1,19 @@
+let sys.int score = 8
+let sys.int day = 2
+
+IF score >= 10 {
+    sys.out("high")
+} ELSE IF score > 5 {
+    sys.out("middle")
+} ELSE {
+    sys.out("low")
+}
+
+SWITCH day {
+    CASE 1:
+        sys.out("one")
+    CASE 2:
+        sys.out("two")
+    DEFAULT:
+        sys.out("other")
+}

@@ -1,0 +1,18 @@
+const sys.int answer = 42
+final sys.str label = "lexical scope demo"
+
+SCOPE {
+    let MOV sys.int answer = 10
+    answer = sys.op(answer + 1)
+    sys.out(label)
+    sys.out(answer)
+
+    SCOPE {
+        const sys.int answer = 99
+        sys.out(answer)
+    }
+
+    sys.out(answer)
+}
+
+sys.out(answer)
