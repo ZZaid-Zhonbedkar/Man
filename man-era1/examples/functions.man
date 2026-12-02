@@ -1,7 +1,0 @@
-let sys.int x = 33 ##global scope variable ##
-
-FUN multiply(x) -> {
-    let sys.int y = 3 ## local scope variable ##
-    sys.out(sys.op(x * y))
-}
-CALL FUN(multiply) ## call the function ##

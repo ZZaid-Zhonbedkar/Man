@@ -1,4 +1,0 @@
-let MOV sys.int x = 10
-    let sys.int y = 9
-    x = sys.op(x + y)
-    sys.out(x)

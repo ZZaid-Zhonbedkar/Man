@@ -1,3 +1,0 @@
-let MOV sys.obj yesorno = ()
-yesorno = sys.in("Yes or NO? :")
-sys.out(yesorno)

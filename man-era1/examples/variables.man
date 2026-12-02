@@ -1,6 +1,0 @@
-let sys.int x = 10
-    let sys.str y = "hello"
-    let sys.float z = "10.1"
-    let sys.bool a = "true"
-    let sys.arr{int} b = {1, 2, 3, 4}
-    let sys.arr(str) c = {"hey", "hello", "MAN", "here!"}

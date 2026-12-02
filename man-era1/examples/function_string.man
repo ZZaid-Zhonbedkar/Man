@@ -1,7 +1,0 @@
-let sys.str greeting = "Hello from a MAN function!"
-
-FUN say_hello(greeting) -> {
-    sys.out(greeting)
-}
-
-CALL FUN(say_hello)
