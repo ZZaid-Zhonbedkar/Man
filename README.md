@@ -1,4 +1,5 @@
 # Man Era 1: The Core
+<img src = "../logo/logo.png">
 
 ManBase is the Rust compiler and C transpiler for the Man language. It currently targets Linux and uses the system C compiler (cc) to produce native programs.
 
