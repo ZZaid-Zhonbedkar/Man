@@ -7,16 +7,16 @@ ManBase is the Rust compiler and C transpiler for the Man language. It currently
 From this directory:
 
 ```bash
-./man --version
+manip --version
 ```
 The Linux launcher builds ManBase with Cargo on first use. It uses /tmp/manbase-target because this checkout's parent directory contains a colon.
 
 ## Use
 ```bash
-./man run examples/hello.man
-./man build examples/operations.man
-./man transpile examples/hello.man -o hello.c
-./manip run examples/hello.man
+manip run examples/hello.man
+manip build examples/operations.man
+manip transpile examples/hello.man -o hello.c
+manip run examples/hello.man
 ```
 run transpiles to C, compiles with cc, and runs the program. build compiles a native executable without running it. Generated C and binaries go into target/ under the current working directory.
 
